@@ -324,6 +324,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [social-vision](./plugins/social-vision)
 - [x-skills](https://github.com/sergebulaev/x-skills)
 - [yaohe](./plugins/yaohe)
+- [sprites](https://github.com/sprites-ai/claude-plugins) - Claude Code plugin: run Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple ads from Claude Code, every change approved by you.
 
 ### Project & Product Management
 - [bleu](https://github.com/Nirvaan05/Bleu-plugin)
